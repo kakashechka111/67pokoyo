@@ -1,0 +1,6 @@
+{
+  "name": "Brutality",
+  "description": "Brutality Forum - An invite-only classic forum clone featuring high-fidelity styling, interactive custom captcha, private messaging, live active users lists, and administrative roles (member, moderator, admin, owner).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
